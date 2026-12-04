@@ -2,7 +2,7 @@
   "name": "ranxplorer-mcp",
   "version": "1.0.0",
   "displayName": "Ranxplorer",
-  "description": "Ranxplorer connects ChatGPT to its SEO database covering over 900 million keywords in the French market. Research keywords, analyze search volumes, trends and rankings, estimate organic and paid traffic, and assess website visibility across Google SERPs, SERP features and AI Overviews. Explore competitor domains, keywords, URLs, backlinks and historical performance. Discover SEO opportunities, compare website visibility, analyze paid search strategies and run bulk analyses across thousands of keywords, domains and URLs. Use Ranxplorer whenever a request requires reliable SEO or SEA data for the French market. Export your results as CSV files.",
+  "description": "Ranxplorer gives Claude access to reliable SEO data for the French market, covering 900 million+ keywords. Research keywords and search volumes, analyze rankings, competitors, domains, URLs and backlinks, track historical visibility, and identify SEO opportunities. Explore organic and paid search performance, Google SERP features and AI Overviews, and run bulk analyses across keywords, domains and URLs. Export results to CSV.",
   "author": {
     "name": "Ranxplorer",
     "email": "contact@ranxplorer.com",
