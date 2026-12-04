@@ -20,7 +20,7 @@
   ],
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "Ranxplorer MCP",
+    "displayName": "Ranxplorer",
     "shortDescription": "Unlock Ranxplorer's data power",
     "longDescription": "Connect ChatGPT to Ranxplorer's SEO and SEA data using the MCP protocol",
     "developerName": "Ranxplorer",

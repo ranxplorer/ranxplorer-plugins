@@ -6,7 +6,7 @@
 
 ## English
 
-The Ranxplorer marketplace provides the `Ranxplorer MCP` plugin.
+The Ranxplorer marketplace provides the `Ranxplorer` plugin.
 
 ### Installation
 
@@ -24,13 +24,13 @@ Add the Ranxplorer marketplace to Codex CLI:
 
 ### Available plugins
 
-- [Ranxplorer MCP](https://github.com/ranxplorer/ranxplorer-plugins/tree/main/plugins/ranxplorer-mcp)
+- [Ranxplorer](https://github.com/ranxplorer/ranxplorer-plugins/tree/main/plugins/ranxplorer-mcp)
 
 ---
 
 ## Français
 
-La marketplace Ranxplorer fournis le plugin `Ranxplorer MCP`.
+La marketplace Ranxplorer fournis le plugin `Ranxplorer`.
 
 ### Claude Code
 
@@ -50,7 +50,7 @@ Ajoutez la marketplace Ranxplorer à Codex CLI :
 
 ### Plugins disponibles
 
-- [Ranxplorer MCP](https://github.com/ranxplorer/ranxplorer-plugins/tree/main/plugins/ranxplorer-mcp)
+- [Ranxplorer](https://github.com/ranxplorer/ranxplorer-plugins/tree/main/plugins/ranxplorer-mcp)
 
 ## Support
 

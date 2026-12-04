@@ -27,20 +27,20 @@ Before you begin, ensure you have the following items:
 
 #### Claude
 
-`Ranxplorer MCP` is available via the [official Claude plugin marketplace](https://claude.com/plugins)
+`Ranxplorer` is available via the [official Claude plugin marketplace](https://claude.com/plugins)
 
 - In the Claude app or on claude.ai, click on `Customize` in the sidebar.
 - Then click on the `Plugins` tab.
-- You should see `Ranxplorer MCP` in the `Marketing` section.
-- Click the `Add` button next to `Ranxplorer MCP` and follow the prompts.
+- You should see `Ranxplorer` in the `Marketing` section.
+- Click the `Add` button next to `Ranxplorer` and follow the prompts.
 
 #### ChatGPT
 
-`Ranxplorer MCP` is available via the [official OpenAI plugin marketplace](https://openai.com/business/plugins).
+`Ranxplorer` is available via the [official OpenAI plugin marketplace](https://openai.com/business/plugins).
 
 - In the ChatGPT app or on chatgpt.com, click on `Plugins` in the sidebar.
-- You should see `Ranxplorer MCP` in the `Data & Analytics` section.
-- Click the `+` next to `Ranxplorer MCP` and follow the prompts.
+- You should see `Ranxplorer` in the `Data & Analytics` section.
+- Click the `+` next to `Ranxplorer` and follow the prompts.
 
 #### Claude Code
 
@@ -84,20 +84,20 @@ Avant de commencer, assurez-vous de disposer des éléments suivants :
 
 #### Claude Code
 
-`Ranxplorer MCP` est disponible via la [marketplace officielle des plugins Claude](https://claude.com/plugins)
+`Ranxplorer` est disponible via la [marketplace officielle des plugins Claude](https://claude.com/plugins)
 
 - Dans l'application Claude ou sur claude.ai, cliquez sur `Personnaliser` dans la barre latérale.
 - Cliquez ensuite sur l'onglet `Plugins`.
-- Vous devriez voir `Ranxplorer MCP` dans la section `Marketing`.
-- Cliquez sur le bouton `Ajouter` situé à côté de `Ranxplorer MCP` et suivez les instructions à l'écran.
+- Vous devriez voir `Ranxplorer` dans la section `Marketing`.
+- Cliquez sur le bouton `Ajouter` situé à côté de `Ranxplorer` et suivez les instructions à l'écran.
 
 #### ChatGPT
 
-`Ranxplorer MCP` est disponible via la [marketplace officielle des plugins OpenAI](https://openai.com/business/plugins).
+`Ranxplorer` est disponible via la [marketplace officielle des plugins OpenAI](https://openai.com/business/plugins).
 
 - Dans l'application ChatGPT ou sur chatgpt.com, cliquez sur `Plugins` dans la barre latérale.
-- Vous devriez voir `Ranxplorer MCP` dans la section `Data & Analytics`.
-- Cliquez sur `+` à côté de `Ranxplorer MCP` et suivez les instructions.
+- Vous devriez voir `Ranxplorer` dans la section `Data & Analytics`.
+- Cliquez sur `+` à côté de `Ranxplorer` et suivez les instructions.
 
 ## Support
 

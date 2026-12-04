@@ -1,7 +1,7 @@
 {
   "name": "ranxplorer-mcp",
   "version": "1.0.0",
-  "displayName": "Ranxplorer MCP",
+  "displayName": "Ranxplorer",
   "description": "Connect Claude to Ranxplorer's SEO and SEA data using the MCP protocol",
   "author": {
     "name": "Ranxplorer",
