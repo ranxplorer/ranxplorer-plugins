@@ -1,7 +1,7 @@
 {
   "name": "ranxplorer-mcp",
   "version": "1.0.0",
-  "description": "Connect ChatGPT or Claude to Ranxplorer's SEO and SEA data using the MCP protocol",
+  "description": "French SEO Analytics & Data",
   "author": {
     "name": "Ranxplorer",
     "email": "contact@ranxplorer.com",
@@ -21,8 +21,8 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Ranxplorer",
-    "shortDescription": "Unlock Ranxplorer's data power",
-    "longDescription": "Connect ChatGPT to Ranxplorer's SEO and SEA data using the MCP protocol",
+    "shortDescription": "French SEO Analytics & Data",
+    "longDescription": "Ranxplorer connects ChatGPT to its SEO database covering over 900 million keywords in the French market. Research keywords, analyze search volumes, trends and rankings, estimate organic and paid traffic, and assess website visibility across Google SERPs, SERP features and AI Overviews. Explore competitor domains, keywords, URLs, backlinks and historical performance. Discover SEO opportunities, compare website visibility, analyze paid search strategies and run bulk analyses across thousands of keywords, domains and URLs. Use Ranxplorer whenever a request requires reliable SEO or SEA data for the French market. Export your results as CSV files.",
     "developerName": "Ranxplorer",
     "category": "Data & Analytics",
     "capabilities": [
